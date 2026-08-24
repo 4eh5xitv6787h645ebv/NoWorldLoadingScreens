@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>NoWorldLoadingScreens</AssemblyName>
+    <RootNamespace>NoWorldLoadingScreens</RootNamespace>
+    <TargetFramework>net6.0</TargetFramework>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <CopyToGameFolder>false</CopyToGameFolder>
+    <DefaultItemExcludes>$(DefaultItemExcludes);vendor/**;verify/**</DefaultItemExcludes>
+  </PropertyGroup>
+
+  <Import Project="vendor\SMAPI\build\common.targets" />
+
+  <ItemGroup>
+    <ProjectReference Include="vendor\SMAPI\src\SMAPI\SMAPI.csproj" Private="False" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="0Harmony" HintPath="vendor\SMAPI\build\0Harmony.dll" Private="False" />
+    <Reference Include="MonoGame.Framework" HintPath="$(GamePath)\MonoGame.Framework.dll" Private="False" />
+    <Reference Include="Stardew Valley" HintPath="$(GamePath)\Stardew Valley.dll" Private="False" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="manifest.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="README.md" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

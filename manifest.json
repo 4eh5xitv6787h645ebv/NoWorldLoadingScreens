@@ -1,0 +1,9 @@
+{
+  "Name": "No World Loading Screens",
+  "Author": "Jake",
+  "Version": "1.0.0",
+  "Description": "Removes the black loading transition between world locations while preserving event and overnight fades.",
+  "UniqueID": "Jake.NoWorldLoadingScreens",
+  "EntryDll": "NoWorldLoadingScreens.dll",
+  "MinimumApiVersion": "4.5.2"
+}

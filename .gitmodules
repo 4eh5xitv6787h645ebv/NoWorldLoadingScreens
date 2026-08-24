@@ -1,0 +1,3 @@
+[submodule "vendor/SMAPI"]
+	path = vendor/SMAPI
+	url = https://github.com/4eh5xitv6787h645ebv/SMAPI.git
